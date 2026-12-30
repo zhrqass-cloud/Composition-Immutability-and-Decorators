@@ -1,0 +1,9 @@
+{
+  "name": "typescript-angular-prep",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "~7.0.2"
+  }
+}
